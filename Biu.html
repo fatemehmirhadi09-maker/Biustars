@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Battle Into</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#071626,#0d2f52);
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:500px;
+height:500px;
+background:#ff8c00;
+filter:blur(180px);
+opacity:.2;
+top:-180px;
+left:-180px;
+animation:move1 10s infinite alternate;
+}
+
+body::after{
+content:"";
+position:fixed;
+width:500px;
+height:500px;
+background:#0077ff;
+filter:blur(180px);
+opacity:.2;
+bottom:-180px;
+right:-180px;
+animation:move2 12s infinite alternate;
+}
+
+@keyframes move1{
+to{
+transform:translate(150px,120px);
+}
+}
+
+@keyframes move2{
+to{
+transform:translate(-120px,-100px);
+}
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+text-align:center;
+}
+
+.logo{
+width:340px;
+max-width:95%;
+margin-top:40px;
+border-radius:15px;
+box-shadow:0 15px 40px rgba(0,0,0,.45);
+}
+
+h1{
+font-size:65px;
+margin-top:30px;
+color:#ffb84d;
+}
+
+.subtitle{
+font-size:24px;
+margin-top:15px;
+color:#d8e4ee;
+}
+
+.website{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#ff9800;
+border-radius:50px;
+font-size:22px;
+font-weight:bold;
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+.website:hover{
+transform:scale(1.05);
+background:#ffae2b;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:70px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+border-radius:18px;
+padding:30px;
+transition:.3s;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,.4);
+}
+
+.card h2{
+color:#ffb84d;
+margin-bottom:15px;
+}
+
+.card p{
+color:#d8d8d8;
+line-height:1.7;
+}
+
+footer{
+margin-top:80px;
+padding:30px;
+color:#8da3b6;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="logo.jpg" class="logo">
+
+<h1>BATTLE INTO</h1>
+
+<p class="subtitle">
+Coming Soon
+</p>
+
+<p style="margin-top:15px;font-size:20px;">
+Battle Into will soon be available at
+</p>
+
+<a class="website" href="#">
+battleinto.com
+</a>
+
+<div class="features">
+
+<div class="card">
+<h2>⚔ Attack</h2>
+<p>
+Attack neighboring countries and conquer new territories to expand your empire.
+</p>
+</div>
+
+<div class="card">
+<h2>🤝 Diplomacy</h2>
+<p>
+Create alliances, make peace, or declare war with neighboring nations.
+</p>
+</div>
+
+<div class="card">
+<h2>🏠 Build</h2>
+<p>
+Build houses, develop your cities, and grow your civilization.
+</p>
+</div>
+
+<div class="card">
+<h2>🛡 Army</h2>
+<p>
+Train soldiers and build different military vehicles and units.
+</p>
+</div>
+
+<div class="card">
+<h2>🗺 Maps</h2>
+<p>
+Play on multiple unique maps with different strategies and challenges.
+</p>
+</div>
+
+<div class="card">
+<h2>🧠 Strategy</h2>
+<p>
+Every decision matters. Use economy, diplomacy, and military power to win.
+</p>
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Battle Into • All Rights Reserved
+
+</footer>
+
+</div>
+
+</body>
+  </html>
